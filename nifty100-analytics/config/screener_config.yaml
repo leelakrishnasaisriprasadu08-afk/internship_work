@@ -1,0 +1,46 @@
+# Nifty 100 Screener Configuration (D-08)
+# Rule: Skip the Financials sector when applying the D/E (debt_to_equity) filter.
+# Rule: All monetary values are in INR Crore.
+
+screener:
+  version: "1.0"
+  default_fiscal_year: "latest"
+  monetary_unit: "INR Crore"
+
+exclusions:
+  debt_to_equity_skip_sectors:
+    - "Financials"
+    - "Banking"
+    - "Financial Services"
+
+strategies:
+  quality_compounders:
+    description: "High ROE/ROCE, low leverage (excl. Financials), consistent profitability."
+    filters:
+      roe_min: 15.0
+      roce_min: 15.0
+      debt_to_equity_max: 0.5
+      opm_min: 12.0
+      net_profit_min: 0.0
+
+  value_picks:
+    description: "Reasonable valuations (SIMULATED market data) with solid fundamentals."
+    simulated_data_warning: true
+    filters:
+      pe_ratio_max: 20.0
+      pb_ratio_max: 3.5
+      roe_min: 12.0
+      debt_to_equity_max: 1.0
+
+  cashflow_leaders:
+    description: "Strong cash conversion and positive free cash flow."
+    filters:
+      fcf_margin_min: 10.0
+      cash_from_operations_min: 0.0
+      debt_to_equity_max: 0.75
+
+  debt_free_giants:
+    description: "Companies with zero interest expense (labeled 'Debt Free')."
+    filters:
+      interest_coverage_eq: "Debt Free"
+      roe_min: 12.0

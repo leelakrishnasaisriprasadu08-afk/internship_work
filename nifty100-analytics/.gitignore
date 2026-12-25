@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets
+.env.local
+.env.*.local
+
+# Databases & raw/generated data (keep schema tracked; ignore binary DBs and data outputs)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+output/
+reports/radar_charts/
+reports/tearsheets/
+reports/sector/
+reports/portfolio/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated temp artifacts
+*.log

@@ -1,0 +1,29 @@
+# Exclude raw datasets and SQLite databases
+Production_Database/
+nifty100-analytics/data/*.db
+nifty100-analytics/data/*.db-journal
+nifty100-analytics/data/*.db-wal
+nifty100-analytics/data/*.db-shm
+nifty100-analytics/output/
+nifty100-analytics/reports/radar_charts/
+nifty100-analytics/reports/tearsheets/
+nifty100-analytics/reports/sector/
+nifty100-analytics/reports/portfolio/
+
+# Environment & secrets
+.env
+**/.env
+.env.local
+**/.env.local
+
+# Python / tests / OS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

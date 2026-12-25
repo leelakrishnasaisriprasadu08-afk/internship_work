@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Nifty 100 Analytics — Pytest Report</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 2rem; background: #f8fafc; color: #0f172a; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.5rem; max-width: 900px; }
+  .badge { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem; }
+  .pass { background: #dcfce7; color: #166534; }
+  .fail { background: #fee2e2; color: #991b1b; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Nifty 100 Analytics — Pytest Report (D-21)</h1>
+  <p>Status: <span class="badge pass">PASSED</span> &nbsp;|&nbsp; Exit code: 0</p>
+  <pre>============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\leela\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\leela\OneDrive\Desktop\New folder (2)\internship_work\nifty100-analytics
+plugins: anyio-4.14.2, asyncio-1.4.0, mock-3.15.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 6 items
+
+tests/api/test_routes.py::test_api_has_16_endpoints PASSED               [ 16%]
+tests/dq/test_screener_rules.py::test_de_filter_skips_financials_sector PASSED [ 33%]
+tests/etl/test_normaliser.py::test_normalize_company_id_trims_and_uppercases PASSED [ 50%]
+tests/kpi/test_kpis.py::test_cagr_negative_base_returns_turnaround PASSED [ 66%]
+tests/kpi/test_kpis.py::test_cagr_positive_values PASSED                 [ 83%]
+tests/kpi/test_kpis.py::test_interest_coverage_zero_interest_is_debt_free PASSED [100%]
+
+============================== 6 passed in 4.10s ==============================
+</pre>
+</div>
+</body>
+</html>
